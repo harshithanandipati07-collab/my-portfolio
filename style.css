@@ -1,0 +1,82 @@
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f4f7f6;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Navbar */
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #007acc;
+    text-decoration: none;
+    display: inline-block;
+    margin: 20px;
+}
+
+/* Sections General */
+.section {
+    padding: 60px 20px;
+    max-width: 900px;
+    margin: 0 auto;
+    background: #ffffff;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+h1, h2, h3 {
+    color: #007acc;
+    margin-bottom: 15px;
+}
+
+span {
+    color: #ff5722;
+}
+
+/* Buttons & Links */
+a {
+    color: #007acc;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Contact Box */
+.contact-box {
+    padding: 20px 0;
+}
+
+.contact-links a {
+    display: inline-block;
+    margin-right: 20px;
+    font-weight: bold;
+    background: #007acc;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+}
+
+.contact-links a:hover {
+    background: #005999;
+    text-decoration: none;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #777;
+    font-size: 14px;
+}

@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+
+  <title>praharshitha nandipati| Portfolio</title>
+
+ <style>
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f4f7f9;
+    color: #333;
+    line-height: 1.7;
+}
+
+/* Header & Navbar */
+header {
+    background: #ffffff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 15px 20px;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 700;
+    color: #007acc;
+    text-transform: capitalize;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: #555;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #007acc;
+    text-decoration: none;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 40px 20px;
+    gap: 40px;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.tag {
+    background: #e1f0fa;
+    color: #007acc;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 600;
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    color: #222;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: #ff5722;
+}
+
+.intro {
+    font-size: 18px;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+/* Buttons */
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.btn {
+    padding: 10px 24px;
+    border-radius: 6px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s;
+    display: inline-block;
+}
+
+.btn.primary {
+    background: #007acc;
+    color: white;
+}
+
+.btn.primary:hover {
+    background: #005999;
+    text-decoration: none;
+}
+
+.btn.secondary {
+    background: transparent;
+    color: #007acc;
+    border: 2px solid #007acc;
+}
+
+.btn.secondary:hover {
+    background: #007acc;
+    color: white;
+    text-decoration: none;
+}
+
+.hero-image img {
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    border: 5px solid white;
+}
+
+/* Sections General */
+.section {
+    padding: 50px 30px;
+    max-width: 1100px;
+    margin: 0 auto 30px auto;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+}
+
+.section h2 {
+    color: #007acc;
+    font-size: 26px;
+    margin-bottom: 25px;
+    border-bottom: 3px solid #e1f0fa;
+    padding-bottom: 8px;
+    display: inline-block;
+}
+
+/* Timeline/Education */
+.timeline {
+    display: grid;
+    gap: 20px;
+}
+
+.timeline-card {
+    background: #fdfdfd;
+    padding: 20px;
+    border-left: 4px solid #007acc;
+    border-radius: 0 8px 8px 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.02);
+}
+
+.timeline-card h3 {
+    font-size: 18px;
+    color: #333;
+}
+
+.timeline-card p {
+    color: #666;
+    font-size: 15px;
+}
+
+.timeline-card span {
+    font-size: 13px;
+    color: #888;
+    font-weight: 600;
+}
+
+/* Skills */
+.skills-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skills-grid span {
+    background: #f0f4f8;
+    color: #333;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    border: 1px solid #e2e8f0;
+}
+
+/* Project Cards */
+.project-card {
+    background: #fdfdfd;
+    padding: 25px;
+    border-radius: 8px;
+    border: 1px solid #eef2f5;
+}
+
+.project-card h3 {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.project-card p {
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.tech-stack {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.tech-stack span {
+    background: #eef2f5;
+    color: #007acc;
+    font-size: 12px;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-weight: 600;
+}
+
+.project-links {
+    display: flex;
+    gap: 10px;
+}
+
+/* Certifications & Achievements Grid */
+.cert-grid, .achievement-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.cert-card, .achievement-card {
+    background: #fdfdfd;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #eef2f5;
+    text-decoration: none;
+    color: inherit;
+    transition: transform 0.3s, box-shadow 0.3s;
+    display: block;
+}
+
+.cert-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.05);
+    text-decoration: none;
+}
+
+.cert-card h3, .achievement-card h3 {
+    font-size: 17px;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.cert-card p, .achievement-card p {
+    font-size: 14px;
+    color: #666;
+}
+
+.cert-card span {
+    font-size: 12px;
+    color: #ff5722;
+    font-weight: 600;
+}
+
+/* Contact */
+.contact-box {
+    display: grid;
+    gap: 15px;
+}
+
+.contact-box p {
+    font-size: 16px;
+    color: #444;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.contact-box i {
+    color: #007acc;
+    font-size: 18px;
+}
+
+.contact-links {
+    margin-top: 10px;
+    display: flex;
+    gap: 15px;
+}
+
+.contact-links a {
+    background: #333;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.contact-links a:hover {
+    background: #007acc;
+    text-decoration: none;
+}
+
+/* Top Button */
+#topBtn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #007acc;
+    color: white;
+    border: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    font-size: 18px;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #888;
+    font-size: 14px;
+    background: #fff;
+    margin-top: 40px;
+    border-top: 1px solid #eef2f5;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .navbar, .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+    .nav-links {
+        margin-top: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .hero-buttons {
+        justify-content: center;
+    }
+    .hero-image {
+        order: -1;
+    }
+}
+</style
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #777;
+    font-size: 14px;
+}
+</style>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+
+
+<body>
+
+
+<header>
+  <nav class="navbar">
+    <h2 class="logo">praharshitha nandipati</h2>
+
+
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#certificates">Certificates</a></li>
+      <li><a href="#achievements">Achievements</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+
+<section id="home" class="hero">
+  <div class="hero-content">
+    <p class="tag">Aspiring Full Stack Developer</p>
+
+
+    <h1>Hi, I'm <span>praharshitha nandipati</span></h1>
+
+
+    <p class="intro">
+      A Computer Science student passionate about building practical web applications,
+      solving real-world problems, and learning modern technologies.
+    </p>
+
+
+    <div class="hero-buttons">
+      <a href="#projects" class="btn primary">View Projects</a>
+      <a href="#contact" class="btn secondary">Contact Me</a>
+    </div>
+  </div>
+
+
+  <div class="hero-image">
+    <img src="{{ url_for('static', filename='images/profile.jpg') }}" alt="praharshitha nandipati">
+  </div>
+</section>
+
+
+<section id="about" class="section">
+  <h2>About Me</h2>
+
+
+  <p class="about-text">
+    Aspiring Full Stack Developer and Computer Science student with a strong interest in software development
+    and modern web technologies. Skilled in Python, Java, C, HTML, CSS, and JavaScript, with hands-on experience
+    in building real-world projects. Passionate about learning, problem-solving, and creating impactful applications.
+  </p>
+</section>
+
+
+<section id="education" class="section">
+  <h2>Education</h2>
+
+
+  <div class="timeline">
+    <div class="timeline-card">
+      <h3>B.Tech in Computer Science and Engineering</h3>
+      <p>Pragati Engineering College, Surampalem</p>
+      <span>2024 - 2028 | CGPA: 6.54</span>
+    </div>
+
+
+    <div class="timeline-card">
+      <h3>Intermediate - MPC</h3>
+      <p>Aditya Junior College, kakinada</p>
+      <span>2022 - 2024 | 69.5%</span>
+    </div>
+
+
+    <div class="timeline-card">
+      <h3>SSC</h3>
+      <p>vidyanjali School, valasapakala</p>
+      <span>2017 - 2022 | 96.16%</span>
+    </div>
+  </div>
+</section>
+
+
+<section id="skills" class="section">
+  <h2>Skills</h2>
+
+
+  <div class="skills-grid">
+    <span>Python</span>
+    <span>Java</span>
+    <span>C</span>
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>JavaScript</span>
+    <span>Flask</span>
+    <span>SQLite</span>
+    <span>SQLAlchemy</span>
+    <span>Bootstrap</span>
+    <span>Git</span>
+    <span>GitHub</span>
+    <span>Generative AI</span>
+    <span>Prompt Engineering</span>
+  </div>
+</section>
+
+
+<section id="projects" class="section">
+  <h2>Projects</h2>
+
+
+  <div class="project-card">
+    <h3>AI Career Copilot</h3>
+
+
+    <p>
+      A full-stack AI-powered career guidance platform built using Flask, SQLite, Bootstrap,
+      and Gemini AI. It includes Resume Analysis, ATS-style scoring, AI Mentor Chat,
+      Career Roadmaps, Mock Interviews, Skill Gap Analysis, Project Recommendations,
+      Portfolio Generator, and Analytics Dashboard.
+    </p>
+
+
+    <div class="tech-stack">
+      <span>Python</span>
+      <span>Flask</span>
+      <span>SQLite</span>
+      <span>Gemini AI</span>
+      <span>Bootstrap</span>
+      <span>Render</span>
+    </div>
+
+
+    <div class="project-links">
+      <a href="https://ai-career-copilot-cg9u.onrender.com" target="_blank" class="btn primary">Live Demo</a>
+      <a href="https://github.com/harshithanandipati/AI-Career-Copilot" target="_blank" class="btn secondary">GitHub</a>
+    </div>
+  </div>
+</section>
+
+
+<section id="certificates" class="section">
+  <h2>Certifications</h2>
+
+
+  <div class="cert-grid">
+
+
+    <a class="cert-card" href="/certificate/nptel_java" target="_blank">
+      <h3>Programming in Java</h3>
+      <p>NPTEL - IIT Kharagpur</p>
+      <span>Golden Elite | Score: 94%</span>
+    </a>
+
+
+    <a class="cert-card" href="/certificate/paper_publication" target="_blank">
+      <h3>Research Paper Publication</h3>
+      <p>MAT Journals</p>
+      <span>The Liar's Paradox: Can We Trust What LLMs Say?</span>
+    </a>
+
+
+    <a class="cert-card" href="/certificate/llm_young_developers" target="_blank">
+      <h3>LLM For Young Developers</h3>
+      <p>INDIAai × Meta × NASSCOM</p>
+      <span>Foundational Course</span>
+    </a>
+
+
+    <a class="cert-card" href="/certificate/ibm_design_thinking" target="_blank">
+      <h3>Enterprise Design Thinking Practitioner</h3>
+      <p>IBM SkillsBuild</p>
+      <span>2025</span>
+    </a>
+
+
+    <a class="cert-card" href="/certificate/deloitte_data_analytics" target="_blank">
+      <h3>Data Analytics Job Simulation</h3>
+      <p>Deloitte Australia - Forage</p>
+      <span>2026</span>
+    </a>
+
+
+    <a class="cert-card" href="/certificate/ai_skills_passport" target="_blank">
+      <h3>AI Skills Passport</h3>
+      <p>EY × Microsoft</p>
+      <span>AI & Employability Skills</span>
+    </a>
+
+
+        <a class="cert-card" href="/certificate/aws_data_engineering" target="_blank">
+      <h3>Data Engineering Virtual Internship</h3>
+      <p>AWS Academy × EduSkills</p>
+      <span>2025</span>
+    </a>
+
+
+    <a class="cert-card" href="/certificate/android_developer" target="_blank">
+      <h3>Android Developer Virtual Internship</h3>
+      <p>Google for Developers × EduSkills</p>
+      <span>2025</span>
+    </a>
+
+
+    <a class="cert-card" href="/certificate/java_fullstack" target="_blank">
+      <h3>Java Full Stack Developer Virtual Internship</h3>
+      <p>EduSkills Academy</p>
+      <span>2026</span>
+    </a>
+
+
+    <a class="cert-card" href="/certificate/workshop" target="_blank">
+      <h3>Web Application Development Workshop</h3>
+      <p>Pragati Engineering College × Brainovision</p>
+      <span>Workshop + 24-Hour Hackathon</span>
+    </a>
+
+
+  </div>
+</section>
+
+
+<section id="achievements" class="section">
+  <h2>Achievements</h2>
+
+
+  <div class="achievement-grid">
+    <div class="achievement-card">
+      <h3>Academic Excellence</h3>
+      <p>Current B.Tech CGPA: 6.54</p>
+      <p>Intermediate MPC: 69.5%</p>
+      <p>SSC: 85%</p>
+    </div>
+
+
+    
+    <div class="achievement-card">
+      <h3>NPTEL Recognition</h3>
+      <p>Programming in Java - Golden Elite</p>
+      <p>Score: 94%</p>
+    </div>
+
+
+    <div class="achievement-card">
+      <h3>Research & Publications</h3>
+      <p>Published paper: “The Liar's Paradox: Can We Trust What LLMs Say?”</p>
+      <p>AI-Powered Traffic Management paper accepted for SASIGD 2026 oral presentation.</p>
+    </div>
+  </div>
+</section>
+
+
+<section id="contact" class="section contact">
+  <h2>Contact Me</h2>
+
+
+  <div class="contact-box">
+    <p><i class="bi bi-telephone"></i> 9866052867</p>
+    <p><i class="bi bi-envelope"></i> harshithanandipati07@gmail.com</p>
+
+
+    <div class="contact-links">
+      <a href="https://github.com/Harshitha Nandipati" target="_blank">
+        <i class="bi bi-github"></i> GitHub
+      </a>
+
+
+      <a href="https://www.linkedin.com/in/Harshitha Nandipati" target="_blank">
+        <i class="bi bi-linkedin"></i> LinkedIn
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<footer>
+  <p>© 2026 praharshitha nandipati | Personal Portfolio</p>
+</footer>
+
+
+<button id="topBtn">↑</button>
+
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+
+</body>
+</html>
